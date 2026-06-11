@@ -1,0 +1,9 @@
+Qwen2.5-7B-Instruct/
+merged_model/
+merged_model_precise/
+merged_model_precise_tokenizer_backup/
+LLaMA-Factory/
+Anaconda3-*.sh
+*.docx
+*_report_*.json
+checkpoint-*/
